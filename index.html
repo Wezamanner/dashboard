@@ -3,9 +3,211 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="container">
+    <section class="sidebar">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="40
+            " height="40" fill="currentColor"><title>view-grid</title><path d="M3,11H11V3H3M3,21H11V13H3M13,21H21V13H13M13,3V11H21V3" /></svg>       
+             Dashboard
+        </div>
+        <div class="side">
+        <div class="side-link">
+        <svg class="home"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width="24"
+  height="24"
+  fill="currentColor">
+  <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+</svg>
+        <p>Home</p>
+        </div>
+         <div class="side-link">
+        <svg class=profile"" xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width="24"
+  height="24"
+  fill="currentColor"
+>
+  <path d="M2 3h20a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m0 2v14h20V5H2m2 2h10v2H4V7m0 4h6v2H4v-2m12.5 0a2.5 2.5 0 1 1-2.5 2.5 2.5 2.5 0 0 1 2.5-2.5m0 6c2 0 3.5 1 3.5 2.5V21h-7v-.5c0-1.5 1.5-2.5 3.5-2.5z"/></svg>
+        <p>Profile</p>
+        </div>
+         <div class="side-link">
+        <svg class="message"  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width="24"
+  height="24"
+  fill="currentColor"
+>
+  <path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg>
+        <p>Message</p>
+        </div>
+
+         <div class="side-link">
+        <svg class="history" xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 24 24"
+      width="24"
+  height="24"
+  fill="currentColor"
+>
+  <path d="M12 20a8 8 0 1 1 8-8 8 8 0 0 1-8 8m0-18A10 10 0 1 0 22 12 10 10 0 0 0 12 2m.5 5h-2v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+        <p>History</p>
+        </div>
+         <div class="side-link">
+        <svg class="task" xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width="24"
+  height="24"
+  fill="currentColor"
+>
+  <path d="M19 2H8a2 2 0 0 0-2 2v12h2V4h11V2m3 4H12a2 2 0 0 0-2 2v14l4-4h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2m0 10h-8.83L12 17.17V8h10v8z"/>
+</svg>
+        <p>Tasks</p>
+        </div>
+         <div class="side-link">
+        <svg class="communities" xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width="24"
+  height="24"
+  fill="currentColor"
+>
+  <path d="M16 11c1.66 0 3-1.34 3-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3m-8 0c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3m0 2c-2.33 0-7 1.17-7 3.5V19h10v-2.5C11 14.17 6.33 13 4 13m12 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h4v-2.5c0-2.33-4.67-3.5-5-3.5z"/></svg>
+        <p>Communities</p>
+        </div>
+        </div>
+     <div class="side-below">
+          <div class="side-link">
+        <svg class="setting"  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width="24"
+  height="24"
+  fill="currentColor"
+>
+  <path d="M12 8a4 4 0 1 1-4 4 4 4 0 0 1 4-4m8.94 4a7.94 7.94 0 0 0-.34-2.34l2.05-1.6-2-3.46-2.41.97a8.09 8.09 0 0 0-2.03-1.18L15.5 2h-3l-.71 2.39a8.09 8.09 0 0 0-2.03 1.18l-2.41-.97-2 3.46 2.05 1.6A7.94 7.94 0 0 0 4.06 12c0 .8.12 1.57.34 2.34l-2.05 1.6 2 3.46 2.41-.97c.6.48 1.28.87 2.03 1.18L12.5 22h3l.71-2.39a8.09 8.09 0 0 0 2.03-1.18l2.41.97 2-3.46-2.05-1.6c.22-.77.34-1.54.34-2.34z"/></svg>
+        <p>Setting</p>
+        </div> 
+         <div class="side-link">
+        <svg class="support" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M14 2H6C4.89 2 4 2.9 4 4V20C4 21.11 4.89 22 6 22H18C19.11 22 20 21.11 20 20V8L14 2M18 20H6V4H13V9H18V20M15 13C15 14.89 12.75 15.07 12.75 16.76H11.25C11.25 14.32 13.5 14.5 13.5 13C13.5 12.18 12.83 11.5 12 11.5S10.5 12.18 10.5 13H9C9 11.35 10.34 10 12 10S15 11.35 15 13M12.75 17.5V19H11.25V17.5H12.75Z" /></svg>
+        <p>support</p>
+        </div>  
+        <div class="side-link">
+        <svg class="privacy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11V5L12,1L21,5V11M12,21C15.75,20 19,15.54 19,11.22V6.3L12,3.18L5,6.3V11.22C5,15.54 8.25,20 12,21M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9" /></svg>
+        <p>Privacy</p>
+        </div>
+    </div>
+    </section>
+    <section class="header">
+      <div class="search-pro">
+        <div  class="search">      
+     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+     width="29" height="29" fill="currentColor" class="ser-svg"><path d="M15.5,14L20.5,19L19,20.5L14,15.5V14.71L13.73,14.43C12.59,15.41 11.11,16 9.5,16A6.5,6.5 0 0,1 3,9.5A6.5,6.5 0 0,1 9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.43,13.73L14.71,14H15.5M9.5,4.5L8.95,4.53C8.71,5.05 8.34,5.93 8.07,7H10.93C10.66,5.93 10.29,5.05 10.05,4.53C9.87,4.5 9.69,4.5 9.5,4.5M13.83,7C13.24,5.97 12.29,5.17 11.15,4.78C11.39,5.31 11.7,6.08 11.93,7H13.83M5.17,7H7.07C7.3,6.08 7.61,5.31 7.85,4.78C6.71,5.17 5.76,5.97 5.17,7M4.5,9.5C4.5,10 4.58,10.53 4.73,11H6.87L6.75,9.5L6.87,8H4.73C4.58,8.47 4.5,9 4.5,9.5M14.27,11C14.42,10.53 14.5,10 14.5,9.5C14.5,9 14.42,8.47 14.27,8H12.13C12.21,8.5 12.25,9 12.25,9.5C12.25,10 12.21,10.5 12.13,11H14.27M7.87,8L7.75,9.5L7.87,11H11.13C11.21,10.5 11.25,10 11.25,9.5C11.25,9 11.21,8.5 11.13,8H7.87M9.5,14.5C9.68,14.5 9.86,14.5 10.03,14.47C10.28,13.95 10.66,13.07 10.93,12H8.07C8.34,13.07 8.72,13.95 8.97,14.47L9.5,14.5M13.83,12H11.93C11.7,12.92 11.39,13.69 11.15,14.22C12.29,13.83 13.24,13.03 13.83,12M5.17,12C5.76,13.03 6.71,13.83 7.85,14.22C7.61,13.69 7.3,12.92 7.07,12H5.17Z" /></svg>
+      <input class="search-bar" type="search">
+      </div>
+      <div class="pro">
+        <div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="29" height="29" fill="currentColor" class="bell"><title>bell-outline</title><path d="M10 21H14C14 22.1 13.1 23 12 23S10 22.1 10 21M21 19V20H3V19L5 17V11C5 7.9 7 5.2 10 4.3V4C10 2.9 10.9 2 12 2S14 2.9 14 4V4.3C17 5.2 19 7.9 19 11V17L21 19M17 11C17 8.2 14.8 6 12 6S7 8.2 7 11V18H17V11Z" /></svg>
+        </div>
+        <div >
+      <img src="laughing-face-emoji-profile-image-600w-2509254745.webp" class="profile" />
+    </div>
+      <div class="name">Wezir Muhammed</div>
+      </div>
+      </div>
+      <div class="intro">
+        <div>
+          <img src="laughing-face-emoji-profile-image-600w-2509254745.webp"  class="below-pro">
+      <div class="text">
+      <p class="above-name">Hi there</p>
+      <h2>Wezir Muhammed(@wezamanner)</h2>
+      </div>
+      </div>
+      <div class="btn">
+      <button class="new">New</button>
+      <button class="upload">Upload</button>
+      <button class="share">Share</button>
+      </div>
+    </div>
+    </section>
     
+    
+    <section class="main">
+      <div class="article">
+        <h3 class="small-header">Your Project</h3>
+        <div class="article-cards">
+            <div class="cards">
+                <h5>Super Cool Project</h5>
+                <p>Now that you've made your Holy Grail layout responsive, we are going to have some fun making it a bit more complicated and adding some features. You might find this to be a bit more challenging than you expected. You might even be tempted to use Flexbox. But for the sake of th</p>
+            </div>
+            <div class="cards">
+                 <h5>Super Cool Project</h5>
+                <p>Now that you've made your Holy Grail layout responsive, we are going to have some fun making it a bit more complicated and adding some features. You might find this to be a bit more challenging than you expected. You might even be tempted to use Flexbox. But for the sake of th</p>
+            </div>
+            <div class="cards">
+                 <h5>Super Cool Project</h5>
+                <p>Now that you've made your Holy Grail layout responsive, we are going to have some fun making it a bit more complicated and adding some features. You might find this to be a bit more challenging than you expected. You might even be tempted to use Flexbox. But for the sake of th</p>
+            </div>
+            <div class="cards">
+                 <h5>Super Cool Project</h5>
+                <p>Now that you've made your Holy Grail layout responsive, we are going to have some fun making it a bit more complicated and adding some features. You might find this to be a bit more challenging than you expected. You might even be tempted to use Flexbox. But for the sake of th</p>
+            </div>
+            <div class="cards">
+                 <h5>Super Cool Project</h5>
+                <p>Now that you've made your Holy Grail layout responsive, we are going to have some fun making it a bit more complicated and adding some features. You might find this to be a bit more challenging than you expected. You might even be tempted to use Flexbox. But for the sake of th</p>
+            </div>
+             <div class="cards">
+                <h5>Super Cool Project</h5>
+                <p>Now that you've made your Holy Grail layout responsive, we are going to have some fun making it a bit more complicated and adding some features. You might find this to be a bit more challenging than you expected. You might even be tempted to use Flexbox. But for the sake of th</p>
+            </div>
+        </div>
+        </div>
+        <div class="side-list">
+          <div class="bah">
+            <div class="side-card">
+                <h4>For this exercise you</h4>
+                <div> will need to add some CSS declaration blocks to the style.css file. Look through the HTML to see what selectors and combinators you can use.</div>
+            </div>
+            <div class="devider"></div>
+              <div class="side-card">
+                <h4>For this exercise you</h4>
+                 <div> will need to add some CSS declaration blocks to the style.css file. Look through the HTML to see what selectors and combinators you can use.</div>
+            </div>
+            <div class="devider"></div>
+              <div class="side-card">
+                <h4>For this exercise you</h4>
+                     <div> will need to add some CSS declaration blocks to the style.css file. Look through the HTML to see what selectors and combinators you can use.</div>
+            </div>
+       </div>
+       <h3 class="trend">Trending</h3>
+        <div class="trending">
+            <div>
+                <h4>@abudi
+                </h4>
+                    <div>super cool project</div>
+                    </div>
+                    <div>
+                <h4>@wez
+                </h4>
+                    <div>super cool project</div>
+                    </div>
+                    <div>
+                <h4>@kal
+                </h4>
+                    <div>super cool project</div>
+                    </div>
+                    <div>
+            <h4>@suda
+                </h4>
+                    <div>Super cool project
+                    </div>
+        </div>
+        </div>
+         </div>
+
+    </section>
+  </div>  
 </body>
 </html>
